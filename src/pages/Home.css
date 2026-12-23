@@ -1,0 +1,405 @@
+
+/* MAIN */
+
+.home-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 30px;
+  color: #263C56;
+}
+
+/* HEADER */
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 65px;
+}
+
+.home-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: #A7C7E7;
+}
+
+.header-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8295A9;
+}
+
+/* WELCOME */
+
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.welcome-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #8295A9;
+  font-weight: 700;
+}
+
+.welcome-section h1 {
+  font-size: clamp(42px, 7vw, 65px);
+  line-height: 1.05;
+  margin: 15px 0;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.welcome-section h1 span {
+  color: #80ACD6;
+}
+
+.welcome-section p {
+  color: #8295A9;
+  font-size: 15px;
+}
+
+.welcome-decoration {
+  font-size: 100px;
+  color: #A7C7E7;
+  opacity: 0.6;
+}
+
+/* STATISTICS */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 55px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 25px rgba(90, 125, 160, 0.06);
+}
+
+.stat-card span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #8295A9;
+  margin-bottom: 12px;
+}
+
+.stat-card strong {
+  font-size: 34px;
+  color: #263C56;
+}
+
+.stat-highlight {
+  background: rgba(167, 199, 231, 0.45);
+}
+
+/* TASK SECTION */
+
+.tasks-section {
+  margin-bottom: 50px;
+}
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.tasks-header h2 {
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.tasks-header p {
+  font-size: 13px;
+  color: #8295A9;
+}
+
+/* ADD BUTTON */
+
+.add-task-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #A7C7E7;
+  color: #263C56;
+  border-radius: 12px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.add-task-button:hover {
+  background: #8EB6DC;
+  transform: translateY(-2px);
+}
+
+.add-task-button span {
+  font-size: 20px;
+}
+
+/* TASK LIST */
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(90, 125, 160, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(90, 125, 160, 0.1);
+}
+
+.task-check {
+  width: 23px;
+  height: 23px;
+  border: 2px solid #A7C7E7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.task-check.checked {
+  background: #80ACD6;
+  border-color: #80ACD6;
+}
+
+/* TASK INFO */
+
+.task-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-info h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+.task-completed {
+  text-decoration: line-through;
+  color: #A0ADBA;
+}
+
+.task-status {
+  font-size: 11px;
+  color: #80ACD6;
+}
+
+.status-done {
+  color: #7D9C83;
+}
+
+/* ACTIONS */
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.done-button {
+  background: #DCEAF7;
+  color: #52799F;
+  border: none;
+  border-radius: 9px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.done-button:hover {
+  background: #A7C7E7;
+  color: #263C56;
+}
+
+.undo-button {
+  background: #E3EADF;
+  color: #657B62;
+}
+
+.undo-button:hover {
+  background: #CBDCC5;
+}
+
+.delete-task-button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #A0ADBA;
+  font-size: 23px;
+  transition: all 0.2s ease;
+}
+
+.delete-task-button:hover {
+  background: #FFE8E8;
+  color: #D66B6B;
+}
+
+.edit-task-button {
+  background: #F0F4F8;
+  color: #71869C;
+  border: none;
+  border-radius: 9px;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.edit-task-button:hover {
+  background: #DCEAF7;
+  color: #52799F;
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+  text-align: center;
+  padding: 55px 20px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px dashed #C5D6E5;
+  border-radius: 18px;
+}
+
+.empty-state span {
+  font-size: 40px;
+  color: #A7C7E7;
+}
+
+.empty-state h3 {
+  margin: 12px 0 7px;
+}
+
+.empty-state p {
+  color: #8295A9;
+  font-size: 13px;
+}
+
+/* FOOTER */
+
+.home-footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(130, 149, 169, 0.2);
+  padding-top: 20px;
+  color: #9AA9B8;
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .home-container {
+    padding: 25px 18px;
+  }
+
+  .home-header {
+    margin-bottom: 45px;
+  }
+
+  .header-label {
+    font-size: 9px;
+  }
+
+  .welcome-decoration {
+    font-size: 55px;
+  }
+
+  .stats-container {
+    gap: 8px;
+  }
+
+  .stat-card {
+    padding: 15px 10px;
+  }
+
+  .stat-card span {
+    font-size: 9px;
+  }
+
+  .stat-card strong {
+    font-size: 26px;
+  }
+
+  .tasks-header {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .add-task-button {
+    padding: 10px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .task-card {
+    padding: 16px 12px;
+    gap: 10px;
+  }
+
+  .task-actions {
+    gap: 4px;
+  }
+
+  .done-button {
+    padding: 8px 10px;
+  }
+
+  .home-footer {
+    gap: 10px;
+    font-size: 9px;
+  }
+
+  .edit-task-button {
+    padding: 8px 10px;
+  }
+}
